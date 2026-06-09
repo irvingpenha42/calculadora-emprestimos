@@ -1,0 +1,24 @@
+// Paleta - estilo "razao contabil": tinta azul profunda sobre papel quente.
+$ink: #16243b;
+$ink-soft: #2c3e5c;
+$paper: #f7f5f0;
+$surface: #ffffff;
+$line: #d9d4c8;
+$line-soft: #ece8df;
+$accent: #1f6feb;
+$accent-dark: #1a5fcc;
+$erro: #b3261e;
+$erro-bg: #fdeceb;
+$texto: #1d2738;
+$texto-suave: #5b6678;
+
+// Cores dos grupos de colunas (espelham os grupos da planilha).
+$g-emprestimo: #1f3a5f;
+$g-parcela: #2f5d50;
+$g-principal: #6b4a2b;
+$g-juros: #5a3d6b;
+
+// Tipografia.
+$fonte-titulo: 'Georgia', 'Times New Roman', serif;
+$fonte-corpo: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$fonte-numero: 'SFMono-Regular', 'Consolas', 'Liberation Mono', 'Menlo', monospace;
